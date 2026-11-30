@@ -151,7 +151,7 @@ export function ordinaryStatSourceGroups(
   pushGroup(groups, "script", { labelKey: "ui.app.script" }, [scriptEffectFor(selections.script)])
   pushGroup(groups, "divinecraft", { labelKey: "ui.app.divinecraft" }, [divinecraftEffectFor(selections.divinecraft)])
 
-  const innerWayEffects = innerWayEffectRulesFor(buildSetup.innerWays, breakthrough.soloLevel, pathId, definitions)
+  const innerWayEffects = innerWayEffectRulesFor(buildSetup.innerWays, breakthrough.soloLevel, definitions)
     .filter(
       rule =>
         requirementIsUnconditional(rule.requirement) &&
